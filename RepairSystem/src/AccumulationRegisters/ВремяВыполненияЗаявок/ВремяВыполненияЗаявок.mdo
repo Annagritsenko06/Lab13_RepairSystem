@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="51604128-d29e-400c-a678-3a51f5a0a59d">
+  <producedTypes>
+    <selectionType typeId="1c68cb43-23ea-4639-9f63-d6184805dece" valueTypeId="66b5e764-644c-4fc6-a807-647730494e92"/>
+    <listType typeId="a5efa49c-eab9-4e99-9cdf-323bc5b07150" valueTypeId="d112d957-8757-40c9-99b1-64c4c0af17a7"/>
+    <managerType typeId="4dbc9489-9d02-41a5-96ea-be1f664ac755" valueTypeId="d795468f-1882-402b-827e-e0dad1af0bd1"/>
+    <recordSetType typeId="b8d5efcf-2c52-418c-a078-d5c400216ff2" valueTypeId="c705e45a-0145-4e41-a72c-5bc3078e5473"/>
+    <recordKeyType typeId="f0b3abfe-c9d8-4212-9704-6a05e6e6a0c2" valueTypeId="98b5103f-16e3-4003-a2c0-07c6b31a8576"/>
+    <recordType typeId="4cba3bba-e719-4ea6-b98e-0290e0cf9662" valueTypeId="a718b334-41a7-4f7b-8d44-6edfac021427"/>
+  </producedTypes>
+  <name>ВремяВыполненияЗаявок</name>
+  <synonym>
+    <key>ru</key>
+    <value>Время выполнения заявок</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <registerType>Turnovers</registerType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSplitting>true</enableTotalsSplitting>
+</mdclass:AccumulationRegister>

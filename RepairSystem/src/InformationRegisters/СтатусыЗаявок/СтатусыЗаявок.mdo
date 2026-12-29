@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="cad61878-46ce-4322-b2b7-1f3327e74a73">
+  <producedTypes>
+    <selectionType typeId="3f62db03-b386-4fee-970b-f641aab427ef" valueTypeId="d8a35509-7acb-4515-81ab-be4eb1f0e791"/>
+    <listType typeId="51cdd508-ae2c-4c74-8ea7-7cc13dd5fc77" valueTypeId="4c9a6e87-0773-4fba-90bf-c2f7ee71c000"/>
+    <managerType typeId="18007b15-0fed-43a9-b804-402e2a14d062" valueTypeId="37092552-5dcf-4285-a6c1-693c72077aad"/>
+    <recordSetType typeId="0de144c5-91e9-4adb-bad0-301c32d05bb5" valueTypeId="59008e32-bd21-4c26-b8b6-c25ae82531b9"/>
+    <recordKeyType typeId="91fd79f1-8381-4432-a67f-203a5407e3d7" valueTypeId="1322b134-2f20-4b70-82e3-dd8474a67f09"/>
+    <recordType typeId="dfdc8d17-624e-41c1-a9e6-d4cd0df0fc79" valueTypeId="4e6fe51c-6b14-4e0f-a69f-6304dde1df57"/>
+    <recordManagerType typeId="36d439c1-e0e9-43a6-b344-ecdb3ebdc6ac" valueTypeId="717d073a-7899-49af-96bb-299230bb128c"/>
+  </producedTypes>
+  <name>СтатусыЗаявок</name>
+  <synonym>
+    <key>ru</key>
+    <value>Статусы заявок</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <informationRegisterPeriodicity>Second</informationRegisterPeriodicity>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:InformationRegister>

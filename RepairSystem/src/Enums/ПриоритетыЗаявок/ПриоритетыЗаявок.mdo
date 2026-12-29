@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="adef878f-70e9-49d4-acdf-06eacb8217e6">
+  <producedTypes>
+    <refType typeId="78bf2814-23bd-4973-8cee-a809eff64a44" valueTypeId="eba259ad-8518-4176-beea-2a5b01b12bf0"/>
+    <listType typeId="0b74851c-9acf-474d-b6ee-da2f8a221482" valueTypeId="372aae6c-61b9-4c6d-b4c1-bb13bda8fabf"/>
+    <managerType typeId="c79e14ff-dc80-4878-81aa-3e6e8551cafc" valueTypeId="31f9bfc4-aeaa-4af5-8b52-d010307ef7ae"/>
+  </producedTypes>
+  <name>ПриоритетыЗаявок</name>
+  <synonym>
+    <key>ru</key>
+    <value>Приоритеты заявок</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="96c609ee-4ede-462d-aa08-968cc5b5ef9a">
+    <name>Низкий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Низкий</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="e7b642fb-2e43-4161-8c98-559de4056de1">
+    <name>Средний</name>
+    <synonym>
+      <key>ru</key>
+      <value>Средний</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="98aac7b9-83ba-42d4-a028-a457994924b8">
+    <name>Высокий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Высокий</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

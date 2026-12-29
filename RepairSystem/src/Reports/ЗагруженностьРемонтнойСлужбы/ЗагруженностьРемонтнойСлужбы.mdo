@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="86b83834-8c66-4206-9f7e-cb6874207289">
+  <producedTypes>
+    <objectType typeId="ab1090b4-c854-4abf-9725-b5f1ba161df6" valueTypeId="998fbf7f-ad40-4514-a744-5e1e8ed85c27"/>
+    <managerType typeId="6e18700c-96bf-4218-9878-dda3f056ae44" valueTypeId="4cb746ec-493f-4cb3-9b29-578fa755a68a"/>
+  </producedTypes>
+  <name>ЗагруженностьРемонтнойСлужбы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Загруженность ремонтной службы</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+</mdclass:Report>

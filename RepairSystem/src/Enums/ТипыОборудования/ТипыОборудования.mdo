@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b3ae581e-3b8b-4342-b6ff-4d37eeedb1d9">
+  <producedTypes>
+    <refType typeId="5a744adc-0ae4-4b27-9b40-76afe44ae758" valueTypeId="45cfa0f3-de1b-4920-b8b1-af1202cff8c8"/>
+    <listType typeId="1a7428ce-3b53-4060-b3bc-7e62b61652f3" valueTypeId="5cd8bd04-a24f-4e30-ba1e-25dd986dded0"/>
+    <managerType typeId="9f7f06dc-b5b7-4553-ac07-b7202b203eb8" valueTypeId="6e76c344-38a2-4662-aa74-0c7017f28866"/>
+  </producedTypes>
+  <name>ТипыОборудования</name>
+  <synonym>
+    <key>ru</key>
+    <value>Типы оборудования</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Enum>

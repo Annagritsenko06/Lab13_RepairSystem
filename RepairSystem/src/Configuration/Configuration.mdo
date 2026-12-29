@@ -12,7 +12,6 @@
   <containedObjects classId="51f2d5d8-ea4d-4064-8892-82951750031e" objectId="58cd601c-0050-4056-8b02-b0adcdf92038"/>
   <containedObjects classId="e68182ea-4237-4383-967f-90c1e3370bc7" objectId="9d2fb06a-a51d-4136-81c9-a286acf46639"/>
   <containedObjects classId="fb282519-d103-4dd3-bc12-cb271d631dfc" objectId="af4e3923-9714-4702-93e8-607db1108e66"/>
-  <configurationExtensionCompatibilityMode>8.3.27</configurationExtensionCompatibilityMode>
   <defaultRunMode>ManagedApplication</defaultRunMode>
   <usePurposes>PersonalComputer</usePurposes>
   <scriptVariant>Russian</scriptVariant>
@@ -39,4 +38,18 @@
     </synonym>
     <languageCode>ru</languageCode>
   </languages>
+  <subsystems>Subsystem.Аналитика</subsystems>
+  <subsystems>Subsystem.НСИ</subsystems>
+  <subsystems>Subsystem.РемонтнаяСлужба</subsystems>
+  <catalogs>Catalog.ВидыНеисправностей</catalogs>
+  <catalogs>Catalog.Оборудование</catalogs>
+  <catalogs>Catalog.Сотрудники</catalogs>
+  <documents>Document.ЗаявкаНаРемонт</documents>
+  <enums>Enum.ПриоритетыЗаявок</enums>
+  <enums>Enum.СтатусыЗаявок</enums>
+  <enums>Enum.ТипыОборудования</enums>
+  <reports>Report.ЗагруженностьРемонтнойСлужбы</reports>
+  <reports>Report.РейтингНеисправностей</reports>
+  <informationRegisters>InformationRegister.СтатусыЗаявок</informationRegisters>
+  <accumulationRegisters>AccumulationRegister.ВремяВыполненияЗаявок</accumulationRegisters>
 </mdclass:Configuration>
