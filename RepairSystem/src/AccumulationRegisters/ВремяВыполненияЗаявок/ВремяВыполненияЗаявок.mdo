@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<mdclass:AccumulationRegister xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="51604128-d29e-400c-a678-3a51f5a0a59d">
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="51604128-d29e-400c-a678-3a51f5a0a59d">
   <producedTypes>
     <selectionType typeId="1c68cb43-23ea-4639-9f63-d6184805dece" valueTypeId="66b5e764-644c-4fc6-a807-647730494e92"/>
     <listType typeId="a5efa49c-eab9-4e99-9cdf-323bc5b07150" valueTypeId="d112d957-8757-40c9-99b1-64c4c0af17a7"/>
@@ -17,4 +17,20 @@
   <registerType>Turnovers</registerType>
   <dataLockControlMode>Managed</dataLockControlMode>
   <enableTotalsSplitting>true</enableTotalsSplitting>
+  <resources uuid="7808ca9e-1faf-467b-9765-c27e6a1fc1f8">
+    <name>КоличествоЗаявок</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество заявок</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
 </mdclass:AccumulationRegister>
