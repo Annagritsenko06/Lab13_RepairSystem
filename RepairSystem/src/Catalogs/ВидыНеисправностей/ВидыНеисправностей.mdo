@@ -30,6 +30,8 @@
   <defaultPresentation>AsDescription</defaultPresentation>
   <editType>InDialog</editType>
   <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.ВидыНеисправностей.Form.ФормаЭлемента</defaultObjectForm>
+  <defaultListForm>Catalog.ВидыНеисправностей.Form.ФормаСписка</defaultListForm>
   <attributes uuid="a8aae8b7-8c24-416f-9a6a-0b2a4125fbbf">
     <name>НормативЧасов</name>
     <synonym>
@@ -70,4 +72,22 @@
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
+  <forms uuid="c87f76e6-2f74-49ce-9a5c-ef3a0bf7bbc0">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма элемента</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="27b0211e-d52a-43d6-b381-dc4cc4a76e7f">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
 </mdclass:Catalog>
