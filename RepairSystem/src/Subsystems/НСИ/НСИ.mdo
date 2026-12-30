@@ -7,4 +7,7 @@
   </synonym>
   <includeHelpInContents>true</includeHelpInContents>
   <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Catalog.ВидыНеисправностей</content>
+  <content>Catalog.Оборудование</content>
+  <content>Catalog.Сотрудники</content>
 </mdclass:Subsystem>

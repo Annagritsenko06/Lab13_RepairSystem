@@ -12,4 +12,39 @@
   </synonym>
   <quickChoice>true</quickChoice>
   <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="a01be085-fda2-464f-a00c-2396a3a27210">
+    <name>Компьютер</name>
+    <synonym>
+      <key>ru</key>
+      <value>Компьютер</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="971ad4fc-23e2-444b-a787-875f34312806">
+    <name>Ноутбук</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ноутбук</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="f41bd851-18ed-432c-a667-b75827e9a7d8">
+    <name>Принтер</name>
+    <synonym>
+      <key>ru</key>
+      <value>Принтер</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="c4ba527b-100b-48f3-8289-3d55b274b2d5">
+    <name>Сканер</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сканер</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="cb740c21-5e32-4fb1-b47d-6ae0d91fc8be">
+    <name>ОргТехникаПрочее</name>
+    <synonym>
+      <key>ru</key>
+      <value>Орг техника прочее</value>
+    </synonym>
+  </enumValues>
 </mdclass:Enum>
